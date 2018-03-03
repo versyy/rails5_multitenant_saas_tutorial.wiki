@@ -1,4 +1,5 @@
-# Overview
+# Rails5 Multi Tenant SaaS Tutorial
+## Overview
 This tutorial arose out of not finding a comprehensive starting point that pulled together many of the disparate features I keep returning to in trying to set up POC applications.  Mainly:
 
 * Multi-tenanacy with [act_as_tenant](https://github.com/ErwinM/acts_as_tenant)
