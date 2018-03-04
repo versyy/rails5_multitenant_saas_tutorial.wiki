@@ -19,8 +19,8 @@ bundle exec rake db:migrate
 # use rubocop to clean-up formatting
 rubocop --auto-correct
 ```
-* add basic account validation and testing ([27712e6](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/27712e6d04a141c5b9bd5f65e90e40922d7df0c1))
-* add global Tenant/Account scoping ([8386988](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/83869886b5d5fb44632dc372ad5d7f3766ef26fc))
+* add basic account validation and testing ([2e2e8c4](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/2e2e8c4eb09f1a00946a29eb933ba41cf2103dff))
+* add global Tenant/Account scoping ([eb20921](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/eb20921bd8d9d1d87e34973750bec43f4357455d))
 
 ## Authentication
 * install [Devise](https://github.com/plataformatec/devise) and [Devise-Multi_email](https://github.com/allenwq/devise-multi_email) gems ([cf52230](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/cf522300e089ebb33c23eddc4e03c1543b23e027))
@@ -28,5 +28,3 @@ rubocop --auto-correct
 ```sh
 rails generate devise:install
 ```
-* 
-
