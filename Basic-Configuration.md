@@ -1,3 +1,14 @@
+## Overview
+In case folks are wondering about my basic new rails app configuration, I prefer to jump straight into a TDD setup with:
+In addition, I have captured my [basic configuration](https://github.com/versyy/rails5_multitenant_saas_tutorial/wiki#setup), which includes:
+* Automatic testing with [Guard](https://github.com/guard/guard)
+* Code linting with [CodeClimate](https://codeclimate.com)
+* Continuous integration with [Travis-CI](https://travis-ci.org)
+* Deployment and hosting with [Heroku](https://heroku.com)
+
+Take a look below and the step-by-step setup.
+
+## Steps
 To get started, we need to create a rails app.  I prefer to use postgres, rspec and straight javascript so I'll skip coffescript and the built-in test suite. ([321c02b](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/321c02b9367d90a91bc59d56d6066b41e21a9024))
 ```sh
 rails new rails5_multitenant_saas_tutorial --database=postgresql --skip-coffee --skip-test
