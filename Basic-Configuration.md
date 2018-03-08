@@ -37,11 +37,13 @@ bundle exec rails generate rspec:install
     3. add CodeClimate test coverage to the project. Note: because you don't have any code yet, you won't have any test coverage reports in Code Climate ([e80f6a9](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/e80f6a92362ee8bc69acd799b8bc1d96c561669f))
 * Add UUID usage for ID fields ([fd6b0be](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/fd6b0beae44ef8db81118e41cf05a569ac6390de))
 * Add Heroku (assumes you have a [Heroku.com]c(https://heroku.com) account and the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
-    1. create a Procfile and configure puma ([76501ae](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/76501ae31c1e708a4ec71d739758508da8690e73))
-    2. create a heroku app and push the code
+    1. create a `Procfile` and configure puma ([76501ae](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/76501ae31c1e708a4ec71d739758508da8690e73))
+    2. add `app.json` for Heroku review apps ([]()) 
+    3. create a heroku app and push the code
 ```sh
 # set HOST_NAME to your heroku app name
 heroku create
 heroku config:set WEB_CONCURRENCY=2 RAILS_MAX_THREADS=4 DATABASE_CONNECTIONS=9 HOST_NAME=rmst-prod01
 git push heroku master
 ```
+* explicitely use database url for db connectivity ([]())
