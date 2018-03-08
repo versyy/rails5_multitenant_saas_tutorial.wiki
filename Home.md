@@ -19,12 +19,27 @@ bundle exec rake db:migrate
 # use rubocop to clean-up formatting
 rubocop --auto-correct
 ```
-* add basic account validation and testing ([2e2e8c4](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/2e2e8c4eb09f1a00946a29eb933ba41cf2103dff))
-* add global Tenant/Account scoping ([eb20921](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/eb20921bd8d9d1d87e34973750bec43f4357455d))
+* add basic account validation and testing ([8386d86](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/8386d86f2b6f4561bf457f9c8398d9eda1a77ede))
+* add before_action to ApplicationController enforcing multitenancy where applicable ([0a76946](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/0a7694626225b48bc3e9dcf8d042f5a161def6b1))
+* add Welcome page to root ([9095de6](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/9095de631db3b794319aa62e791817321fc78582))
 
 ## Authentication
-* install [Devise](https://github.com/plataformatec/devise) and [Devise-Multi_email](https://github.com/allenwq/devise-multi_email) gems ([cf52230](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/cf522300e089ebb33c23eddc4e03c1543b23e027))
-* add default Devise configuration ([da29d68](da29d68a51d50a645ae0d471b2b27705b6d9ef0b))
+* install [Devise](https://github.com/plataformatec/devise) gem ([a8bbafc](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/a8bbafc))
+* add default Devise configuration ([71b051a](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/71b051a))
 ```sh
 rails generate devise:install
 ```
+* Configure environment/application_controller for Devise ([1ac9cc0](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/1ac9cc0))
+* add Users model with Devise capabilities ([957a5a0](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/957a5a0))
+* add Devise controllers; reformat for improved linting ([7be539b](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/7be539b))
+```sh
+bundle exec rails g devise:controllers users --controllers=passwords confirmations registrations sessions
+```
+* refactored devise controllers to support multitenancy ([674167d](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/674167d))
+* add Devise views ([01d8766](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/01d8766))
+* include Account creation in user registration ([057203c](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/057203c))
+* update welcome#index with basic sign-in/sign-up/sign-up logic ([f90b49b](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/f90b49b))
+* added additional fields when updating user details ([3ae0cbe](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/3ae0cbe))
+
+## Authentication - Multi-Email Support
+
