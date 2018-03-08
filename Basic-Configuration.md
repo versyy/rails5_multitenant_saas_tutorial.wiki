@@ -40,7 +40,8 @@ bundle exec rails generate rspec:install
     1. create a Procfile and configure puma ([76501ae](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/76501ae31c1e708a4ec71d739758508da8690e73))
     2. create a heroku app and push the code
 ```sh
+# set HOST_NAME to your heroku app name
 heroku create
-heroku config:set WEB_CONCURRENCY=2 RAILS_MAX_THREADS=4 DATABASE_CONNECTIONS=9
+heroku config:set WEB_CONCURRENCY=2 RAILS_MAX_THREADS=4 DATABASE_CONNECTIONS=9 HOST_NAME=rmst-prod01
 git push heroku master
 ```
