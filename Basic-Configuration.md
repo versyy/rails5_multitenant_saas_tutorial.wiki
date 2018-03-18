@@ -23,6 +23,10 @@ bundle exec rails generate rspec:install
 ```
 * configure rspec ([5ca1db1](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/5ca1db16debe7c9e625d94acfd6fa21563dae7ff));  mainly housekeeping again...
 * add guard ([257c392](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/257c39242ddf8d4cb7ce679527df5e9f0d6ca128)) for TDD;  specifically configures both automatic running of rspec and rubocop checks
+```sh
+# ensure spring rspec binstub exists
+spring binstub rspec
+```
 * add rubocop.yml config ([a7bca00](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/a7bca002a62d694d37e18a17059cc47d4a8654f6));  mainly housekeeping preferences...
 * run rubocop first-pass clean-up with `bundle exec rubocop --auto-correct` ([8cc21f6](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/8cc21f66eae56cd99e9a8b8cd39a06676e0dbb10))
 * rubocop clean-up ([6f555c0](https://github.com/versyy/rails5_multitenant_saas_tutorial/commit/6f555c0410a814cf6e9c84c44e97ae799c430625)); housekeeping for a clean rubocop run
